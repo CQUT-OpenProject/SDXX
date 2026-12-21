@@ -9,7 +9,6 @@
 | --- | --- |
 | [`EXP/`](EXP/) | 实验一至四的代码（`code/`）与报告 PDF |
 | [`EXP/report(template)/`](<EXP/report(template)/>) | 实验报告 LaTeX 模板、示例代码与素材 |
-| [`CCP/report(template)/`](<CCP/report(template)/>) | 综合课程设计报告 LaTeX 模板 |
 | [`environment.yml`](environment.yml) | Conda 基础环境配置（`python=3.7.5`） |
 
 ## 实验索引
@@ -57,4 +56,4 @@ pip install -r EXP/EXP_4/code/requirements.txt
 
 ## 报告模板
 
-`EXP/report(template)/` 与 `CCP/report(template)/` 均可在各自目录运行 `tectonic template.tex` 编译；`EXP/report(template)/` 另附 `.latexmkrc`，也支持用 `latexmk` 调用 `xelatex` 编译。
+`EXP/report(template)/` 可直接运行 `tectonic template.tex` 编译。
